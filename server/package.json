@@ -1,0 +1,33 @@
+{
+  "name": "shopops-server",
+  "version": "1.0.0",
+  "description": "ShopOps Agent Backend Server",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "nodemon --exec ts-node src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "db:init": "ts-node src/scripts/init-db.ts",
+    "db:seed": "ts-node src/scripts/seed-mock.ts",
+    "db:setup": "ts-node src/scripts/setup-mysql.ts"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "mysql2": "^3.11.0",
+    "node-cron": "^3.0.3",
+    "sqlite3": "^6.0.1",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.5.0",
+    "@types/node-cron": "^3.0.11",
+    "@types/uuid": "^10.0.0",
+    "nodemon": "^3.1.4",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.4"
+  }
+}
